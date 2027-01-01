@@ -1,0 +1,5 @@
+[package]
+name = "sentinel-risk-exec"
+version = "0.1.0"
+edition = "2024"
+description = "Out-of-band pre-trade risk firewall, kill-switch state machine, and exact-integer balance ledger."
