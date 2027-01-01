@@ -1,5 +1,7 @@
 # sentinel-risk-exec
 
+[![CI](https://github.com/mueezahmed455/sentinel-risk-exec/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/sentinel-risk-exec/actions/workflows/ci.yml)
+
 Pure Rust (`std`-only, `edition = "2024"`) out-of-band pre-trade risk engine, kill-switch state machine, and idempotent exact-integer balance ledger.
 
 ## Scope Note
